@@ -58,4 +58,4 @@ The app works without any keys. The briefing and AI coach need your own free key
 
 ## History
 
-This repo started as a SwiftUI app in April 2026. I rewrote it in React Native so it runs on both iOS and Android. The SwiftUI version is kept at the tag [`swiftui-v1`](https://github.com/Hamedmousavi97/daily-planner-ios/tree/swiftui-v1).
+This repo started as a SwiftUI app in April 2026. I rewrote it in React Native so it runs on both iOS and Android. The SwiftUI version is kept on the branch [`swiftui-v1`](https://github.com/Hamedmousavi97/daily-planner-ios/tree/swiftui-v1).
