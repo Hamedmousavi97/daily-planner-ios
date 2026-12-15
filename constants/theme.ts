@@ -1,0 +1,70 @@
+export const Theme = {
+  spacing: {
+    xs: 4,
+    sm: 8,
+    md: 16,
+    lg: 24,
+    xl: 32,
+    xxl: 48,
+  },
+  radius: {
+    sm: 8,
+    md: 14,
+    lg: 20,
+    xl: 28,
+    full: 999,
+  },
+  font: {
+    xs: 11,
+    sm: 13,
+    md: 15,
+    lg: 17,
+    xl: 20,
+    xxl: 24,
+    xxxl: 32,
+    display: 40,
+  },
+  // Fraunces = warm serif for display moments (titles, big numbers).
+  // Karla = humanist grotesk for everything else.
+  fontFamily: {
+    display: 'Fraunces_700Bold',
+    displaySemi: 'Fraunces_600SemiBold',
+    displayMedium: 'Fraunces_500Medium',
+    displayItalic: 'Fraunces_500Medium_Italic',
+    body: 'Karla_400Regular',
+    bodyMedium: 'Karla_500Medium',
+    bodySemi: 'Karla_600SemiBold',
+    bodyBold: 'Karla_700Bold',
+    bodyExtraBold: 'Karla_800ExtraBold',
+  },
+  shadow: {
+    sm: {
+      shadowColor: '#000',
+      shadowOffset: { width: 0, height: 2 },
+      shadowOpacity: 0.28,
+      shadowRadius: 6,
+      elevation: 3,
+    },
+    md: {
+      shadowColor: '#000',
+      shadowOffset: { width: 0, height: 5 },
+      shadowOpacity: 0.32,
+      shadowRadius: 10,
+      elevation: 6,
+    },
+    lg: {
+      shadowColor: '#000',
+      shadowOffset: { width: 0, height: 10 },
+      shadowOpacity: 0.36,
+      shadowRadius: 18,
+      elevation: 12,
+    },
+    accent: {
+      shadowColor: '#C8F54A',
+      shadowOffset: { width: 0, height: 4 },
+      shadowOpacity: 0.28,
+      shadowRadius: 12,
+      elevation: 6,
+    },
+  },
+};
